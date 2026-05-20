@@ -1,0 +1,25 @@
+{
+  "name": "stockflow-web-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "純 Web + PWA + Firebase + Capacitor 多店庫存叫貨系統",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.1.0",
+    "@capacitor/cli": "^7.1.0",
+    "@capacitor/core": "^7.1.0",
+    "firebase": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.0.6"
+  }
+}
