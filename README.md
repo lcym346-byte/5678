@@ -128,3 +128,12 @@ stockflow-web-pro/
 - 分店帳號可於系統內建立、編輯、停用。
 - 因 Firebase Auth 前端限制，**重設密碼 / 永久刪除 Auth 使用者** 建議直接到 Firebase Console 的 Authentication 內操作。
 - 系統叫貨計算只採用**各分店最後一筆回報**，避免重複累計。
+
+---
+
+## 部署資訊
+
+- **GitHub Repository**: https://github.com/lcym346-byte/5678
+- **Firebase Project**: webpos-1f626
+- **建置工具**: Vite 7 + Node 20
+- **部署日期**: 2026-05-20
